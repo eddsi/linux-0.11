@@ -53,3 +53,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+Thumbs.db
+*.log
+*.bak
+.DS_Store
+
