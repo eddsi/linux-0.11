@@ -1,0 +1,1 @@
+int tty_write(unsigned c, char * buf, int n);
